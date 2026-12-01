@@ -1,8 +1,9 @@
-# HCL Training – SQL Assessment 3 (`SQL-Assessment-2`)
+# HCL Training – SQL Assessment 3 (`SQL-Assessment-3`)
 
 ## Student Details
 - **Name:** Katakam Dakshit
 - **Student ID:** <YOUR_STUDENT_ID>
+- **Date:** 01/12/2026 (December 1, 2026)
 - **Database & Version:** MySQL <YOUR_MYSQL_VERSION>
 
 ## How to Create the Database and Run the Scripts
